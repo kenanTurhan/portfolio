@@ -10,9 +10,9 @@ interface Props {
 const { projects } = Astro.props;
 ---
 
-<Section text="Featured Projects" href="projects">
+<Section text="Projets" href="projects">
   {
-    projects.map(({ name, summary, image, linkPreview, linkSource }, index) => {
+    projects.map(({ name, summary, image, tags, linkPreview, linkSource }, index) => {
       const top = 98 + index * 40;
       return (
         <div
@@ -26,31 +26,47 @@ const { projects } = Astro.props;
               </h3>
               <p class="text-base text-neutral">{summary}</p>
               <div class="flex gap-5 pt-10 text-white">
-                <a
-                  href={linkSource}
-                  target="_blank"
-                  class="after:relative after:-bottom-1.25 after:content-[url(/external.svg)] hover:underline"
-                >
-                  Source
-                </a>
-                <a
-                  href={linkPreview}
-                  target="_blank"
-                  class="after:relative after:-bottom-1.25 after:content-[url(/external.svg)] hover:underline"
-                >
-                  Preview
-                </a>
+                {linkSource && (
+                  <a
+                    href={linkSource}
+                    target="_blank"
+                    class="after:relative after:-bottom-1.25 after:content-[url(/external.svg)] hover:underline"
+                  >
+                    Code source
+                  </a>
+                )}
+                {linkPreview && (
+                  <a
+                    href={linkPreview}
+                    target="_blank"
+                    class="after:relative after:-bottom-1.25 after:content-[url(/external.svg)] hover:underline"
+                  >
+                    Aperçu
+                  </a>
+                )}
               </div>
             </div>
-            <div class="flex items-end justify-end overflow-hidden">
-              <Image
-                class="h-full w-[95%] rounded-ss-xl rounded-ee-2xl object-none object-top-left sm:h-[85%] sm:w-full"
-                src={image}
-                alt={name}
-                width="736"
-                height="483"
-              />
-            </div>
+            {image ? (
+              <div class="flex items-end justify-end overflow-hidden">
+                <Image
+                  class="h-full w-[95%] rounded-ss-xl rounded-ee-2xl object-none object-top-left sm:h-[85%] sm:w-full"
+                  src={image}
+                  alt={name}
+                  width="736"
+                  height="483"
+                />
+              </div>
+            ) : (
+              <div class="flex items-center px-6 pb-12 sm:pt-12">
+                <ul class="flex flex-wrap gap-3">
+                  {tags?.map((tag) => (
+                    <li class="rounded-full border border-primary/40 px-4 py-1.5 text-sm text-primary">
+                      {tag}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
           </div>
         </div>
       );

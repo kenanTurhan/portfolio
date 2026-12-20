@@ -1,98 +1,129 @@
 import type { SiteConfig, SiteContent } from "../types";
 
 export const SITE_CONFIG: SiteConfig = {
-  title: "Alejandro Múnez — Mobile & Web Developer",
-  author: "Alejandro Múnez Cuntez",
+  title: "Turhan Kenan — Data Science & Industrie 4.0",
+  author: "Turhan Kenan",
   description:
-    "Software Engineer based in San Francisco, USA. I specialize in UI design, web and mobile application development and maintenance.",
-  lang: "en",
-  siteLogo: "/alejandro-small.jpg",
+    "Portfolio de Turhan Kenan, alternant Data Science & Industrie 4.0 chez Safran Seats à Issoudun et étudiant en 4e année à Supinfo.",
+  lang: "fr",
+  siteLogo: "/kenanpp.jpeg",
   navLinks: [
-    { text: "Experience", href: "#experience" },
-    { text: "Projects", href: "#projects" },
-    { text: "About", href: "#about" },
+    { text: "Expérience", href: "#experience" },
+    { text: "Projets", href: "#projects" },
+    { text: "À propos", href: "#about" },
   ],
   socialLinks: [
-    { text: "Twitter", href: "https://github.com/immois/astro-zen" },
-    { text: "LinkedIn", href: "https://github.com/immois/astro-zen" },
-    { text: "Github", href: "https://github.com/immois/astro-zen" },
-    { text: "Youtube", href: "https://github.com/immois/astro-zen" },
-    { text: "Dribbble", href: "https://github.com/immois/astro-zen" },
+    // TODO : ajouter le lien LinkedIn, par exemple :
+    // { text: "LinkedIn", href: "https://www.linkedin.com/in/<ton-profil>" },
+    { text: "Github", href: "https://github.com/kenanTurhan" },
   ],
-  socialImage: "/zen-og.png",
+  socialImage: "/kenanpp.jpeg",
+  // TODO : remplacer par l'URL réelle une fois le site déployé
   canonicalURL: "https://astro-zen.vercel.app",
 };
 
 export const SITE_CONTENT: SiteContent = {
   hero: {
-    name: "Alejandro Múnez",
-    specialty: "Mobile & Web Developer",
+    name: "Turhan Kenan",
+    specialty: "Data Science & Industrie 4.0",
     summary:
-      "Developer based in San Francisco, USA. I specialize in UI design, web and mobile application development and maintenance.",
-    email: "example@email.com",
+      "Je suis Turhan Kenan, alternant Data Science & Industrie 4.0 au sein du banc d'essai de Safran Seats à Issoudun, et étudiant en 4e année à Supinfo. Vous retrouverez sur ce portfolio mes différentes expériences ainsi que mes projets personnels.",
+    email: "turhankenanpro@gmail.com",
   },
   experience: [
     {
-      company: "Zalmart",
-      position: "Lead Android Developer",
-      startDate: "May 2018",
-      endDate: "Sept 2020",
+      company: "Safran Seats",
+      position: "Alternant Data Science & Industrie 4.0",
+      startDate: "Octobre 2024",
+      endDate: "Présent (fin en octobre 2027)",
       summary: [
-        "Implemented advanced memory management and code optimization techniques, resulting in a reduction in application load time by 40% and a decrease in crashes by 25%. This significantly improved user experience and increased user retention by 20%.",
-        "I led a team of developers in building and integrating new features using Jetpack Android components such as LiveData and ViewModel. This enabled us to build scalable and maintainable applications, reducing the crash rate by 20% and speeding up the time to delivery of new features by 15%.",
-        "Integrated Google Pay for in-app purchases, resulting in a 35% increase in mobile transaction revenue. Additionally, implemented Firebase Analytics to gain insights into user behavior, enabling data-driven optimizations and a 30% increase in user retention.",
+        "Création d'un jumeau numérique du banc dynamique, permettant de simuler la décélération d'un siège d'avion en fonction de paramètres comme les caractéristiques du siège, la vitesse ou les barres de décélération.",
+        "Développement et mise en production d'une application métier permettant aux opérateurs réalisant des essais quasi-statiques et cycliques de générer leurs rapports en 30 minutes à 2 heures, contre 5 heures auparavant. Cela permet au banc d'essai d'économiser 22,5 K€ par an en temps opérateur.",
+        "Mise en place d'un outil Python permettant la visualisation simultanée de toutes les vidéos d'un essai dynamique sur un seul écran, synchronisées sur un curseur unique, pour une meilleure post-analyse par les ingénieurs essais. Cela fait gagner 1 h 30 de post-analyse par essai, soit 15 K€ par an.",
       ],
     },
     {
-      company: "Bankit",
-      position: "Mobile Developer",
-      startDate: "Feb 2017",
-      endDate: "May 2018",
+      company: "Stock2Com",
+      position: "Stagiaire développeur Ruby",
+      startDate: "Mars 2024",
+      endDate: "Juillet 2024",
       summary: [
-        "I designed and developed a mobile application using Flutter, allowing it to be deployed on both Android and iOS with a single codebase. This reduced development time by 50% and maintenance costs by 30%, facilitating a consistent user experience on both platforms.",
-        "I integrated biometric authentication and data encryption, significantly improving the security of user data. This implementation resulted in a 40% increase in user trust and a 25% reduction in unauthorized access attempts.",
+        "Optimisation des solutions logicielles existantes à partir des retours utilisateurs.",
+        "Conception et développement d'applications répondant à un cahier des charges.",
       ],
     },
     {
-      company: "Driveer",
-      position: "Frontend Developer",
-      startDate: "Jun 2015",
-      endDate: "Oct 2016",
-      summary:
-        "Developed and integrated a real-time vehicle tracking system using WebSockets, improving accuracy and data update in the application. This functionality increased user satisfaction by 30% and reduced customer service inquiries by 25%.",
+      company: "Invacare",
+      position: "Stagiaire gestionnaire ERP",
+      // TODO : vérifier les dates (celles d'origine venaient du template)
+      startDate: "Juin 2015",
+      endDate: "Octobre 2016",
+      // TODO : préciser tes missions réelles
+      summary: [
+        "Gestion et mise à jour des données dans l'ERP de l'entreprise.",
+        "Suivi des flux et accompagnement des utilisateurs dans l'utilisation de l'outil.",
+      ],
     },
   ],
   projects: [
     {
-      name: "Spotifu Music",
-      summary: "A music streaming app that emulates Spotify's core features.",
-      linkPreview: "/",
-      linkSource: "https://github.com/immois/astro-zen",
-      image: "/spotifu.png",
+      name: "Pipeline de streaming Mastodon",
+      summary:
+        "Pipeline temps réel qui collecte les publications Mastodon #AI, les transporte via Kafka, les nettoie et les agrège avec Spark Structured Streaming, les stocke dans PostgreSQL et entraîne un modèle d'analyse de sentiment avec Spark MLlib.",
+      linkSource: "https://github.com/kenanTurhan/data_streaming",
+      tags: ["Kafka", "Spark Streaming", "Spark MLlib", "PostgreSQL", "Docker", "Jupyter"],
     },
     {
-      name: "Shopp App",
-      summary: "An e-commerce platform that replicates Shopify's key features.",
-      linkPreview: "/",
-      linkSource: "https://github.com/immois/astro-zen",
-      image: "/shopify-clon.png",
+      name: "Pipeline ETL Dagster — Open-Meteo",
+      summary:
+        "Pipeline ETL orchestré par Dagster : extraction quotidienne des données météo Open-Meteo, stockage brut et transformation dans PostgreSQL, planification, partitions rejouables, monitoring des échecs, tests et tableau de bord Streamlit.",
+      linkSource: "https://github.com/kenanTurhan/4DATA",
+      tags: ["Dagster", "Python", "PostgreSQL", "Streamlit", "Docker", "Pytest"],
     },
     {
-      name: "ClonTagram",
-      summary: "A social network that replicates the features of Instagram",
-      linkPreview: "/",
-      linkSource: "https://github.com/immois/astro-zen",
-      image: "/clone-ig.png",
+      name: "API de bibliothèque en ligne",
+      summary:
+        "API REST de gestion d'une bibliothèque : utilisateurs, livres, emprunts et retours, avec authentification, migrations de base de données et documentation Swagger.",
+      linkSource: "https://github.com/kenanTurhan/5BDDD",
+      tags: ["FastAPI", "Oracle", "SQLAlchemy", "Alembic", "Pydantic"],
+    },
+    {
+      name: "7Manager",
+      summary:
+        "Back-end d'une application de gestion d'équipe de foot à 7 : inscription et connexion des joueurs, gestion des postes, le tout exposé via une API FastAPI branchée sur Supabase.",
+      linkSource: "https://github.com/kenanTurhan/7Manager",
+      tags: ["FastAPI", "Supabase", "PostgreSQL", "Pydantic"],
+    },
+    {
+      name: "Freetube",
+      // TODO : préciser ce que fait l'application
+      summary:
+        "Application web full-stack avec un back-end NestJS et un front-end React : authentification JWT et Google, gestion des utilisateurs, base PostgreSQL conteneurisée et API documentée avec Swagger.",
+      linkSource: "https://github.com/kenanTurhan/freetube_v2",
+      tags: ["NestJS", "React", "TypeScript", "PostgreSQL", "TypeORM", "Docker"],
+    },
+    {
+      name: "SUPFile",
+      summary:
+        "Un service d'hébergement de fichiers en ligne, sécurisé et rapide.",
+      linkSource: "https://github.com/tomlahaye/4PROJ-SUPFile.git",
+      image: "/supfile.png",
+    },
+    {
+      name: "Football Data",
+      summary:
+        "Une application web qui permet de consulter des données liées au football et de les comparer entre elles.",
+      linkSource: "https://github.com/kenanTurhan/footballData.git",
+      // Pour afficher une capture : ajouter public/football-data.png puis image: "/football-data.png"
+      tags: ["TypeScript", "Web", "Data"],
     },
   ],
   about: {
     description: `
-      Hi, I’m Alejandro Múnez, a passionate Mobile and Web Developer with a knack for crafting seamless digital experiences. With a strong background in both Android and iOS development, as well as front-end web technologies, I thrive in the intersection where creativity meets technology.
+      Je m'appelle Turhan Kenan. Je suis alternant Data Science & Industrie 4.0 chez Safran Seats à Issoudun, où je travaille sur le banc d'essai : jumeau numérique, applications métier et outils d'analyse qui font gagner du temps aux équipes.
 
-      Over the years, I’ve honed my skills in building robust, user-friendly applications that not only meet the needs of users but also push the boundaries of what’s possible. My projects range from innovative mobile applications to responsive web designs, all with a focus on performance, security, and scalability.
+      En parallèle, je suis en 4e année à Supinfo. J'aime construire des projets complets, de la collecte de données (scraping, API) jusqu'à l'application web ou au tableau de bord, en passant par le back-end et le déploiement avec Docker.
     `,
-    image: "/alejandro-big.jpg",
+    image: "/kenanpp.jpeg",
   },
 };
-
-// #5755ff
