@@ -4,7 +4,7 @@ export const SITE_CONFIG: SiteConfig = {
   title: "Turhan Kenan — Data Science & Industrie 4.0",
   author: "Turhan Kenan",
   description:
-    "Portfolio de Turhan Kenan, alternant Data Science & Industrie 4.0 chez Safran Seats à Issoudun et étudiant en 4e année à Supinfo.",
+    "Portfolio de Turhan Kenan, alternant Data Science & Industrie 4.0 chez Safran Seats à Issoudun et étudiant en 5e année à Supinfo.",
   lang: "fr",
   siteLogo: "/kenanpp.jpeg",
   navLinks: [
@@ -27,7 +27,7 @@ export const SITE_CONTENT: SiteContent = {
     name: "Turhan Kenan",
     specialty: "Data Science & Industrie 4.0",
     summary:
-      "Je suis Turhan Kenan, alternant Data Science & Industrie 4.0 au sein du banc d'essai de Safran Seats à Issoudun, et étudiant en 4e année à Supinfo. Vous retrouverez sur ce portfolio mes différentes expériences ainsi que mes projets personnels.",
+      "Je suis Turhan Kenan, alternant Data Science & Industrie 4.0 au sein du banc d'essai de Safran Seats à Issoudun, et étudiant en 5e année à Supinfo. Vous retrouverez sur ce portfolio mes différentes expériences ainsi que mes projets personnels.",
     email: "turhankenanpro@gmail.com",
   },
   experience: [
