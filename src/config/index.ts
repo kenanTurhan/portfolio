@@ -92,6 +92,7 @@ export const SITE_CONTENT: SiteContent = {
       summary:
         "Back-end d'une application de gestion d'équipe de foot à 7 : inscription et connexion des joueurs, gestion des postes, le tout exposé via une API FastAPI branchée sur Supabase.",
       linkSource: "https://github.com/kenanTurhan/7Manager",
+      linkPreview: "https://7manager.kenanturhan.fr",
       tags: ["FastAPI", "Supabase", "PostgreSQL", "Pydantic"],
     },
     {
